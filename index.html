@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Lista de Tarefas</h1>
+    <p>Adicione suas tarefas!</p>
+    
+     <!-- Campo de input para a tarefa -->
+     <input type="text" id="inputTarefa" placeholder="Digite sua tarefa aqui">
+      <!-- Botão para adicionar a tarefa -->
+     <button onclick="adicionarTarefa()">Adicionar Tarefa</button>
+     <!-- Mensagem de sucesso -->
+     <p id="mensagem">Tarefa adicionada com sucesso!</p>
+     <p id="erro">O campo de tarefa não pode está vazio</p>
+     <input type="checkbox" id="checkbox" style="display: none;"></input>
+     <ul id="listaTarefas">
+         <!-- As tarefas adicionadas aparecerão aqui -->
+     </ul>
+   </div>
+ 
+     <!-- Script com o código JavaScript -->
+     <script src="script.js"></script>
+ </body>
+ </html>
